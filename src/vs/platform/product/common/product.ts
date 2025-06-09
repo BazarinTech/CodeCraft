@@ -60,16 +60,16 @@ else {
 	// Running out of sources
 	if (Object.keys(product).length === 0) {
 		Object.assign(product, {
-			version: '1.102.0-dev',
-			nameShort: 'Code - OSS Dev',
-			nameLong: 'Code - OSS Dev',
-			applicationName: 'code-oss',
-			dataFolderName: '.vscode-oss',
-			urlProtocol: 'code-oss',
-			reportIssueUrl: 'https://github.com/microsoft/vscode/issues/new',
+			version: '1.0.0-custom',
+			nameShort: 'CodeCraft',
+			nameLong: 'CodeCraft Editor',
+			applicationName: 'codecraft',
+			dataFolderName: '.codecraft',
+			urlProtocol: 'codecraft',
+			reportIssueUrl: 'https://github.com/BazarinTech/CodeCraft.git',
 			licenseName: 'MIT',
-			licenseUrl: 'https://github.com/microsoft/vscode/blob/main/LICENSE.txt',
-			serverLicenseUrl: 'https://github.com/microsoft/vscode/blob/main/LICENSE.txt'
+			licenseUrl: 'https://github.com/BazarinTech/CodeCraft/blob/main/LICENSE.txt',
+			serverLicenseUrl: 'https://github.com/BazarinTech/CodeCraft/blob/main/LICENSE.txt'
 		});
 	}
 }
